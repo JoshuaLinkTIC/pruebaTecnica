@@ -1,0 +1,31 @@
+{
+  "name": "prueba-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "msw:init": "node ./mocks/setupMockServer.js"
+  },
+  "dependencies": {
+    "js-cookie": "^3.0.5",
+    "next": "^15.5.4",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.6.0",
+    "@types/react": "19.1.16",
+    "autoprefixer": "^10.4.21",
+    "msw": "^2.11.3",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.0.4"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}
